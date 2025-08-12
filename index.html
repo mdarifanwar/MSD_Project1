@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Portal</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+  <header><b>Smart Property Management</b></header>
+
+  <div class="container">
+    <div class="card">
+      <i class="fas fa-user-shield"></i>
+      <h2>Admin</h2>
+      <button onclick="window.open('admin_login.html', '_blank')">Login</button>
+    </div>
+
+    <div class="card">
+      <i class="fas fa-user"></i>
+      <h2>User</h2>
+      <button onclick="window.open('user_login.html', '_blank')">Login</button>
+      <button onclick="window.open('user_signup.html', '_blank')">Sign Up</button>
+    </div>
+
+    <div class="card">
+      <i class="fas fa-store"></i>
+      <h2>Retailer</h2>
+      <button onclick="window.open('retailer_login.html', '_blank')">Login</button>
+      <button onclick="window.open('retailer_signup.html', '_blank')">Sign Up</button>
+    </div>
+  </div>
+  
+  <script src="script.js"></script>
+</body>
+</html>
